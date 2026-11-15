@@ -11,6 +11,7 @@ def page_context(app, pagename, templatename, context, doctree):
     path = "" if pagename == "index" else app.builder.get_target_uri(pagename)
     url = base + path
     context["pageurl"] = url
+    context.setdefault("metatags", "")
     if doctree is None:
         context["metatags"] += '<meta name="robots" content="noindex, follow" />'
         return
