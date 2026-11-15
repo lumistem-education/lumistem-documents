@@ -4,6 +4,13 @@ Tài liệu LumiSTEM
 Hướng dẫn sử dụng Kitchen, Blockly và Services dành cho khách chưa đăng nhập.
 Bắt đầu với :doc:`getting-started/quickstart` hoặc chọn một phần tài liệu bên dưới.
 
+Mở công cụ
+-----------
+
+* `LumiSTEM Việt Nam <https://lumistem.org/>`_: khám phá nền tảng và các bộ kit STEM.
+* `LumiSTEM Kitchen <https://demo.maker.lumistem.org/>`_: thiết kế khối lệnh và bo mạch.
+* `LumiSTEM Blockly Studio <https://demo.blockly.lumistem.org/>`_: lập trình kéo thả trên trình duyệt.
+
 Bộ phần mềm
 -----------
 

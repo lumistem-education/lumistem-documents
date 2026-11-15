@@ -1,5 +1,9 @@
 import os
+import sys
 from datetime import date
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
 
 project = "LumiSTEM"
 author = "LumiSTEM Education"
@@ -8,11 +12,12 @@ release = os.environ.get("DOCS_VERSION", "dev")
 version = release
 language = "vi"
 root_doc = "index"
-extensions = ["sphinx.ext.githubpages"]
+extensions = ["sphinx.ext.githubpages", "seo"]
 exclude_patterns = []
 html_theme = "sphinx_rtd_theme"
-html_title = f"LumiSTEM Docs · {release}"
-html_short_title = "LumiSTEM Docs"
+html_title = "LumiSTEM Wiki"
+html_short_title = "LumiSTEM Wiki"
+html_baseurl = "https://wiki.lumistem.org/"
 html_static_path = ["_static"]
 html_css_files = ["colors.css"]
 html_show_sourcelink = False
