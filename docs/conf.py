@@ -18,6 +18,7 @@ html_theme = "sphinx_rtd_theme"
 html_title = "LumiSTEM Wiki"
 html_short_title = "LumiSTEM Wiki"
 html_baseurl = "https://wiki.lumistem.org/"
+html_favicon = "_static/favicon.svg"
 html_static_path = ["_static"]
 html_css_files = ["colors.css"]
 html_show_sourcelink = False

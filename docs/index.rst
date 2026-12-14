@@ -1,8 +1,21 @@
 Tài liệu LumiSTEM
 =================
 
-Hướng dẫn sử dụng Kitchen, Blockly và Services dành cho khách chưa đăng nhập.
-Bắt đầu với :doc:`getting-started/quickstart` hoặc chọn một phần tài liệu bên dưới.
+Hướng dẫn sử dụng các bộ kit học tập, Kitchen, Blockly và Services dành cho
+khách chưa đăng nhập. Bắt đầu với :doc:`getting-started/quickstart` hoặc chọn
+một phần tài liệu bên dưới.
+
+Bộ kit học tập
+--------------
+
+Mỗi bộ kit đi kèm thư viện Arduino gói phần cứng thành các khối lệnh để lập
+trình robot và thiết bị nhà thông minh.
+
+* :doc:`Tổng quan bộ kit <kits/overview>`: so sánh các kit và phần cứng chung.
+* :doc:`LumiBOT V1 <kits/lumibot>`: robot hai bánh, điều khiển động cơ, servo,
+  PWM và ADC.
+* :doc:`LumiHome <kits/lumihome>`: bộ kit nhà thông minh, điều khiển GPIO,
+  servo, PWM và đọc 8 kênh analog.
 
 Mở công cụ
 -----------
@@ -25,6 +38,7 @@ Lộ trình sử dụng
 ----------------
 
 #. Chuẩn bị trình duyệt và một thư mục lưu dự án.
+#. Chọn bộ kit đang dùng và cài thư viện Arduino theo hướng dẫn của kit.
 #. Tạo tài nguyên riêng bằng Kitchen nếu cần.
 #. Lập trình bằng các khối lệnh trong Blockly.
 #. Kết nối dịch vụ local để đưa chương trình lên bo mạch.
@@ -51,6 +65,15 @@ vấn đề với file dự án hoặc kết nối thiết bị.
 
    getting-started/quickstart
    getting-started/guest
+
+.. toctree::
+   :hidden:
+   :maxdepth: 1
+   :caption: BỘ KIT HỌC TẬP
+
+   kits/overview
+   kits/lumibot
+   kits/lumihome
 
 .. toctree::
    :hidden:
